@@ -1,11 +1,12 @@
-## Gabriel Pasquarelli
+## Gabriel Pasquarelli - RA:222.200.11-5
 
-<img src="
-![Foto_perfil](https://user-images.githubusercontent.com/84057155/187799140-04382ac3-9a8e-497b-b366-2cfc2ebbf1d9.jpeg)
-" width="200" height="100">
+Adicionar uma imagem
 
 Estudante de Ciência da Computação no Centro Universitário FEI, atualmente trabalho como software engineer no J.P. Morgan Chase desenvolvendo sistemas com Python e Java. Sempre gostei e tive interesse pelo mundo da tecnologia e adoro aprender coisas novas.
 
-## Gabriel Vieira 
+## Gabriel Vieira - RA:222.20012-3 
+
+Adicionar uma imagem
+
 Colocar breve descrição
 
