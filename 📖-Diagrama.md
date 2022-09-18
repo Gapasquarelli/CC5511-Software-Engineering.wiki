@@ -1,3 +1,4 @@
 # Modelo de funcionamento
 
-![Diagram](https://user-images.githubusercontent.com/84057234/190929296-e0662446-873a-4e67-b210-75419a282d3a.jpg)
+
+![Diagram](https://user-images.githubusercontent.com/84057234/190929378-3979b059-ef55-4725-bbc7-79a8e76c0c2e.jpg)
