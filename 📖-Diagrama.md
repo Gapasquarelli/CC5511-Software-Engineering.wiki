@@ -1,4 +1,10 @@
 # Modelo de funcionamento
 
 
-![Diagram](https://user-images.githubusercontent.com/84057234/190929484-b5decdd0-aaa9-4c62-8966-54e8b6500955.jpg)
+![Diagram](https://user-images.githubusercontent.com/84057155/195725502-219d1a0f-68b9-4d28-ac79-087272e1b97c.jpg)\
+
+
+# Agendamentos de disponibilidade
+
+
+![My First Board (1)](https://user-images.githubusercontent.com/84057155/195725662-cd10362e-327b-498f-a0b4-8f48f0df9c55.jpg)
