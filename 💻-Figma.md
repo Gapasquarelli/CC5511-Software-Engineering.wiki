@@ -6,7 +6,7 @@
 <img src="https://user-images.githubusercontent.com/84057155/190929743-5cd57f38-fa62-472c-8de0-c31a7f2c115a.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/84057155/190929811-323c57b7-d08d-41e2-83c9-c97f899a0b79.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/84057155/190929915-7f58b108-0704-4187-b32e-cbc0b8612b60.png" alt="drawing" width="300"/>
-<img src="https://user-images.githubusercontent.com/84057155/190929936-a3aaea0c-42c1-4a6e-bd6c-96f87c450a94.png" alt="drawing" width="300"/>\
+<img src="https://user-images.githubusercontent.com/84057155/190929936-a3aaea0c-42c1-4a6e-bd6c-96f87c450a94.png" alt="drawing" width="300"/>
 
 # Interface para o Cuidador aceitar serviços e gerenciar sua conta (Gabriel Pasquarelli)
 
