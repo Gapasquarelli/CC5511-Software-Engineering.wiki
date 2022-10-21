@@ -7,13 +7,9 @@
 <img src="https://user-images.githubusercontent.com/84057155/190929811-323c57b7-d08d-41e2-83c9-c97f899a0b79.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/84057155/190929915-7f58b108-0704-4187-b32e-cbc0b8612b60.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/84057155/190929936-a3aaea0c-42c1-4a6e-bd6c-96f87c450a94.png" alt="drawing" width="300"/>
-<br>
-<br>
-<br>
-<br>
 
-
-
+<br>
+<br>
 
 # Interface para o Cuidador agendar datas disponíveis: (Gabriel Pasquarelli)
 
@@ -21,8 +17,7 @@
 <img src="https://user-images.githubusercontent.com/84057155/197105600-aeb0e5be-5f66-466e-b0f5-4e773dc764b2.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/84057155/197104749-9a15d3f5-20a8-4c43-9a11-c358e3c4790c.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/84057155/197105374-e18f2f1e-0c0b-43d6-9732-334437225939.png" alt="drawing" width="300"/>
-<br>
-<br>
+
 <br>
 <br>
 
