@@ -22,11 +22,18 @@
 <br>
 
 # Interface para o Cuidador para administrar serviços, ver pagamentos e avaliações: (Gabriel Pasquarelli)
-<img src="https://user-images.githubusercontent.com/84057155/190930156-2bd8ce77-aa6b-47fd-a012-7928ebfbe761.png" alt="drawing" width="300"/>
-<img src="https://user-images.githubusercontent.com/84057155/190930169-4761ebc6-dfc5-4c3f-ac84-cc60d32d8e10.png" alt="drawing" width="300"/>
-<img src="https://user-images.githubusercontent.com/84057155/190930187-54af9a85-144d-446f-9d0f-cf4257242242.png" alt="drawing" width="300"/>
-<img src="https://user-images.githubusercontent.com/84057155/190930274-360d7224-0463-4733-b271-0ebca7d31765.png" alt="drawing" width="300"/>
+
+<img src="https://user-images.githubusercontent.com/84057155/197108043-6eb95621-271d-4a2e-8bd2-d83993e30b1c.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/84057155/197107356-750afc8f-2b18-4e16-a17c-284e0234ac7a.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/84057155/197107468-2f789c99-a4f7-44ad-9f84-7ee5df069d3a.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/84057155/197107537-1af13142-af38-4dcf-ab98-c8021d43cf55.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/84057155/197107740-8bfea4a0-da6b-4ed0-af39-cebb6402e647.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/84057155/197108651-693171c0-c130-4eb6-8454-f86941ed4660.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/84057155/197107880-7abf01a7-2315-418a-bcc8-bcfb6e3d94b4.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/84057155/197109001-49ebd915-d862-4fdb-a2cf-6ac0c7c5f321.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/84057155/190930299-5d923dff-8025-450f-96ce-a7ee308ba1b2.png" alt="drawing" width="300"/>
+
+
 
 
 
