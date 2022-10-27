@@ -64,7 +64,7 @@
 
 |_**PetSitter**_|_**Pet+**_|
 |:---:|:---------------:|
-|1 - _digite aqui_|
-|2 - _digite aqui_|<br/>
+|1 - _digite aqui_|_digite aqui_|
+|2 - _digite aqui_|_digite aqui_|<br/>
 <br/>
 <br/>
