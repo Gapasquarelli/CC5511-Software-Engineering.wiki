@@ -64,7 +64,7 @@
 
 |_**PetSitter**_|_**Pet+**_|
 |:---:|:---------------:|
-|1 - _digite aqui_|_digite aqui_|
-|2 - _digite aqui_|_digite aqui_|<br/>
+|1 - No momento da confirmação o PetSitter cancela o serviço. | Recebe o cancelamento e notifica o cliente. |
+|2 - PetSitter não confirma o serviço dentro da janela estipulada | Realiza o cancelamento automático do serviço e notifica o cliente. |<br/>
 <br/>
 <br/>
