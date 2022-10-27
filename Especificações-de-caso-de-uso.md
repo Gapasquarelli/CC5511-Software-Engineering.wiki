@@ -35,7 +35,7 @@
 
 # Acompanhar Serviço (Pet Sitter) - Gabriel Pasquarelli
 
-||Agendar Serviço|
+||Acompanhar Serviço|
 |------|---------------|
 |Atores:| Primário: PetSitter <br/> Secundário: Pet+|
 |Sumário:| _digite aqui_|
