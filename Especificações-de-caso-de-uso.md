@@ -5,10 +5,13 @@
 |Sumário:| Cliente realiza agendamento do Pet+|
 |Pré-Condição:| Página de agendamento é exibida e cliente deve ter cadastrado o seu pet|
 |Pós-Condição:| Agendamento é salvo e PetSitter e empresa são notificados. <br/> Cliente espera confirmação do PetSitter. <br/> Após confirmação, Cliente deve esperar retirada e, após, a devolução do Pet.|
+<br/>
 
 |Fluxo Principal|
-|---|
+|:-------:|
+
 |_**Cliente**_|
+|:---:|
 |1 - Cliente digita dados como localização, datas de preferência, quantidade e e espécie do pet e tipo de serviço necessário.|
 |2 - Cliente cadastra seu pet no sistema, inserindo informações de vacinação, nome, idade e outras especificações do animal e confirma.|
 |3 - São apresentados na tela os PetSitters que podem atender próximo à região e com datas congruentes às selecionadas pelo cliente.|
@@ -20,9 +23,11 @@
 <br/>
 
 
-|Fluxo Alternativo||
-|:---:|:---------------:|
+|Fluxo Alternativo|
+|:-------:|
+
 |_**Cliente**_|_**Pet+**_|
+|:---:|:---------------:|
 |1 - No método do pagamento, cliente decide cancelar ou não realiza pagamento. |Agendamento cancelado automaticamente.|
 |2 - Decide cancelar na aba "Meus Agendamentos" |Agendamento é cancelado e PetSitter é notificado.|<br/>
 <br/>
