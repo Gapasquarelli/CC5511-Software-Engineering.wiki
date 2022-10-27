@@ -1,7 +1,7 @@
 # Agendar Serviço (Cliente) - Gabriel Vieira
 ||Agendar Serviço|
 |------|---------------|
-|Atores:| Primário: Cliente <br/> Secundário: PetSitter|
+|Atores:| Primário: Cliente <br/> Secundário: Pet+|
 |Sumário:| Cliente realiza agendamento do Pet+|
 |Pré-Condição:| Página de agendamento é exibida e cliente deve ter cadastrado o seu pet|
 |Pós-Condição:| Agendamento é salvo e PetSitter e empresa são notificados. <br/> Cliente espera confirmação do PetSitter. <br/> Após confirmação, Cliente deve esperar retirada e, após, a devolução do Pet.|
