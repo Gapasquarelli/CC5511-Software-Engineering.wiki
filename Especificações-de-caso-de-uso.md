@@ -11,7 +11,7 @@
 |:-------:|
 
 |_**Cliente**_|
-|:---:|
+|---|
 |1 - Cliente digita dados como localização, datas de preferência, quantidade e e espécie do pet e tipo de serviço necessário.|
 |2 - Cliente cadastra seu pet no sistema, inserindo informações de vacinação, nome, idade e outras especificações do animal e confirma.|
 |3 - São apresentados na tela os PetSitters que podem atender próximo à região e com datas congruentes às selecionadas pelo cliente.|
