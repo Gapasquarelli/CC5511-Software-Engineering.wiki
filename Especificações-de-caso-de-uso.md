@@ -8,7 +8,7 @@
 
 |Fluxo Principal|
 |---|
-|Cliente|
+|_**Cliente**_|
 |1 - Cliente digita dados como localização, datas de preferência, Quantidade e e espécie do pet e tipo de serviço necessário.|
 |2 - Cliente cadastra seu pet no sistema, inserindo informações de vacinação, nome, idade e outras especificações do animal e confirma.|
 |3 - São apresentados na tela os PetSitters que podem atender próximo à região e com datas congruentes às selecionadas pelo cliente.|
@@ -20,8 +20,8 @@
 <br/>
 
 |Fluxo Alternativo||
-|---|---------------|
-|Cliente|Pet+|
+|:---:|:---------------:|
+|_**Cliente**_|_**Pet+**_|
 |1 - No método do pagamento, cliente decide cancelar ou não realiza pagamento. |Agendamento cancelado automaticamente.|
 |2 - Decide cancelar na aba "Meus Agendamentos" |Agendamento é cancelado e PetSitter é notificado.|<br/>
 <br/>
