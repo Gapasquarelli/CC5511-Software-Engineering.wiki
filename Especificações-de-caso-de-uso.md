@@ -38,9 +38,9 @@
 ||Acompanhar Serviço|
 |------|---------------|
 |Atores:| Primário: PetSitter <br/> Secundário: Pet+|
-|Sumário:| _digite aqui_|
-|Pré-Condição:| _digite aqui_|
-|Pós-Condição:| _digite aqui_|
+|Sumário:| PetSitter acompanha e administra seus serviços |
+|Pré-Condição:| PetSitter ter cadastrado suas datas disponíveis com sucesso. <br/> Além disso o o PetSitter precisa receber uma solicitação de serviço e confirma-la |
+|Pós-Condição:| Pet Sitter deve confirmar o recebimento do pet. <br/> Após o o término do serviço, quando o pet for retirado pelo dono, deve confirmar o encerramento do trabalho.|
 <br/>
 
 |Fluxo Principal|
@@ -48,14 +48,14 @@
 
 |_**PetSitter**_|
 |---|
-|1 - _digite aqui_|
-|2 - _digite aqui_|
-|3 - _digite aqui_|
-|4 - _digite aqui_|
-|5 - _digite aqui_ |
-|6 - _digite aqui_|
-|7 - _digite aqui_|
-|8 - _digite aqui_|
+|1 - PetSitter cadastra datas disponíveis, assim como restrições, para se tornar elegível para receber serviços. |
+|2 - PetSitter recebe serviço e deve confirmar dentro de uma janela de tempo. |
+|3 - Após a confirmação do pedido na data agendada o cliente leva o pet até o PetSitter, que por sua vez confirma o recebimento. |
+|4 - Serviço é executado dentro das orientações fornecidas e é possível que o PetSitter acompanhe o progresso pelo aplicativo. |
+|5 - Após o término do serviço o PetSitter deve esperar o dono retirar o pet. |
+|6 - Assim que o pet é retirado pelo dono o PetSitter deve confirmar pelo aplicativo que a retirada foi feita. |
+|7 - Após a confirmação do PetSitter em conjunto com a confirmação do dono do pet o serviço é considerado concluído. |
+|8 - Quando o serviço é concluído o pagamento é liberado para o PetSitter dentro de alguns dias. |
 <br/>
 
 
