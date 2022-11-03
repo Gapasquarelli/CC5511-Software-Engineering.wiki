@@ -52,6 +52,8 @@
 |4 - PetPlus retorna os detalhes do serviço com data e observações |
 |5 - PetSitter confirma trabalho na data agendada |
 |6 - PetPlus atualiza o status do serviço para confirmado e detalha para o PetSitter |
+|7 - PetSitter solicita para ver detalhes do serviço confirmado |
+|8 - PetPlus retorna informações de data e detalhes do serviço |
 <br/>
 
 |_**Fluxo Alternativo**_|
