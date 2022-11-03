@@ -35,12 +35,12 @@
 
 # Acompanhar Serviço (Pet Sitter) - Gabriel Pasquarelli
 
-||Acompanhar Serviço|
+||Acompanhar e Confirmar Serivço|
 |------|---------------|
 |Atores:| Primário: PetSitter <br/> Secundário: Pet+|
 |Sumário:| PetSitter acompanha e administra seus serviços |
-|Pré-Condição:| PetSitter ter cadastrado suas datas disponíveis com sucesso. <br/> Além disso o o PetSitter precisa receber uma solicitação de serviço e confirma-la |
-|Pós-Condição:| Pet Sitter deve confirmar o recebimento do pet. <br/> Após o o término do serviço, quando o pet for retirado pelo dono, deve confirmar o encerramento do trabalho.|
+|Pré-Condição:| PetSitter deve solicitar no aplicativo para visualizar seus serviços <br/> Além disso o PetSitter precisa ter um serviço pendente em sua conta.|
+|Pós-Condição:| PetPlus deve atualizar as informações e informar ao PetSitter. <br/> Além disso a PetPlus deve informar o cliente de que um cuidador aceitou o serviço e ele está confirmado.|
 <br/>
 
 |Fluxo Principal|
@@ -48,14 +48,12 @@
 
 |_**PetSitter**_|
 |---|
-|1 - PetSitter cadastra datas disponíveis, assim como restrições, para se tornar elegível para receber serviços. |
-|2 - PetSitter recebe serviço e deve confirmar dentro de uma janela de tempo. |
-|3 - Após a confirmação do pedido na data agendada o cliente leva o pet até o PetSitter, que por sua vez confirma o recebimento. |
-|4 - Serviço é executado dentro das orientações fornecidas e é possível que o PetSitter acompanhe o progresso pelo aplicativo. |
-|5 - Após o término do serviço o PetSitter deve esperar o dono retirar o pet. |
-|6 - Assim que o pet é retirado pelo dono o PetSitter deve confirmar pelo aplicativo que a retirada foi feita. |
-|7 - Após a confirmação do PetSitter em conjunto com a confirmação do dono do pet o serviço é considerado concluído. |
-|8 - Quando o serviço é concluído o pagamento é liberado para o PetSitter dentro de alguns dias. |
+|1 - PetSitter seleciona a opção para ver seus trabalhos. |
+|2 - PetPlus retorna a lista de todos os trabalhos que estão pendentes, confirmados e em andamento. |
+|3 - PetSitter seleciona um serviço pendente de aprovação |
+|4 - PetPlus retorna os detalhes do serviço com data e observações |
+|5 - PetSitter confirma trabalho na data agendada |
+|6 - PetPlus atualiza o status do serviço para confirmado e detalha para o PetSitter |
 <br/>
 
 
