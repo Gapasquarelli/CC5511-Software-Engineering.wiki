@@ -43,10 +43,8 @@
 |Pós-Condição:| PetPlus deve atualizar as informações e informar ao PetSitter. <br/> Além disso a PetPlus deve informar o cliente de que um cuidador aceitou o serviço e ele está confirmado.|
 <br/>
 
-|Fluxo Principal|
-|:-------:|
 
-|_**PetSitter**_|
+|_**Fluxo Principal**_|
 |---|
 |1 - PetSitter seleciona a opção para ver seus trabalhos. |
 |2 - PetPlus retorna a lista de todos os trabalhos que estão pendentes, confirmados e em andamento. |
@@ -56,13 +54,11 @@
 |6 - PetPlus atualiza o status do serviço para confirmado e detalha para o PetSitter |
 <br/>
 
-
-|Fluxo Alternativo|
-|:-------:|
-
-|_**PetSitter**_|_**Pet+**_|
-|:---:|:---------------:|
-|1 - No momento da confirmação o PetSitter cancela o serviço. | Recebe o cancelamento e notifica o cliente. |
-|2 - PetSitter não confirma o serviço dentro da janela estipulada | Realiza o cancelamento automático do serviço e notifica o cliente. |<br/>
+|_**Fluxo Alternativo**_|
+|---|
+|5.1 - Ao receber os detalhes o PetSitter recusa o serviço.|
+|5.1.2 - PetPlus recebe o cancelamento e altera o status do serviço para cancelado|
+|5.1.3 - Após o serviço cancelado a PetPlus informa o cliente de que o serviço foi cancelado|
+<br/>
 <br/>
 <br/>
