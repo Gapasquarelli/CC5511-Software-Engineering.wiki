@@ -27,7 +27,7 @@
 |_**Cliente**_|_**Pet+**_|
 |:---:|:---------------:|
 |3.1 - No método do pagamento, cliente decide cancelar ou não realiza pagamento. |Agendamento cancelado automaticamente.|
-|2 - Decide cancelar na aba "Meus Agendamentos" |Agendamento é cancelado e PetSitter é notificado.|<br/>
+<br/>
 <br/>
 <br/>
 
