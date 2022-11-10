@@ -17,7 +17,7 @@
 |3 - Cliente escolhe método de pagamento e digita dados de cartão se necessário.|
 |4 - Cliente aguarda confirmação do PetSitter. |
 |5 - Cliente aguarda retirada do pet. Caso o PetSitter cancele, o cliente é notificado. Do contrário, o cliente confirma a entrega do pet.|
-|6 - Após cuidados, cliente aguarda a devolução do pet.|Cuida e devolve pet.|
+|6 - Após cuidados, cliente aguarda a devolução do pet.|
 |7 - Cliente confirma recebimento do pet.|
 <br/>
 
