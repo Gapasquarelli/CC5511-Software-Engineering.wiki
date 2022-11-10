@@ -10,16 +10,15 @@
 |Fluxo Principal|
 |:-------:|
 
-|_**Cliente**_|
-|---|
+|_**Cliente**_|_**Pet+**_|
+|:---:|:---------------:|
 |1 - Cliente digita dados como localização, datas de preferência, quantidade e e espécie do pet e tipo de serviço necessário.|
-|2 - Cliente cadastra seu pet no sistema, inserindo informações de vacinação, nome, idade e outras especificações do animal e confirma.|
-|3 - São apresentados na tela os PetSitters que podem atender próximo à região e com datas congruentes às selecionadas pelo cliente.|
-|4 - Cliente escolhe método de pagamento e digita dados de cartão se necessário.|
-|5 - Cliente aguarda confirmação do PetSitter. |
-|6 - Cliente aguarda retirada do pet. Caso o PetSitter cancele, o cliente é notificado. Do contrário, o cliente confirma a entrega do pet.|
-|7 - Após cuidados, cliente aguarda a devolução do pet.|Cuida e devolve pet.|
-|8 - Cliente confirma recebimento do pet.|
+|2 - Cliente cadastra seu pet no sistema, inserindo informações de vacinação, nome, idade e outras especificações do animal e confirma.| Apresenta na tela os PetSitters que podem atender próximo à região e com datas congruentes às selecionadas pelo cliente.|
+|3 - Cliente escolhe método de pagamento e digita dados de cartão se necessário.|
+|4 - Cliente aguarda confirmação do PetSitter. |
+|5 - Cliente aguarda retirada do pet. Caso o PetSitter cancele, o cliente é notificado. Do contrário, o cliente confirma a entrega do pet.|
+|6 - Após cuidados, cliente aguarda a devolução do pet.|Cuida e devolve pet.|
+|7 - Cliente confirma recebimento do pet.|
 <br/>
 
 
