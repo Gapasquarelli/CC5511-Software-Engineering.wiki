@@ -16,8 +16,8 @@
 |2 - Cliente cadastra seu pet no sistema, inserindo informações de vacinação, nome, idade e outras especificações do animal e confirma.| Apresenta na tela os PetSitters que podem atender próximo à região e com datas congruentes às selecionadas pelo cliente.|
 |3 - Cliente escolhe método de pagamento e digita dados de cartão se necessário.| Recebe informações de pagamento e confirma com banco/órgão de crédito|
 |4 - Cliente aguarda confirmação do PetSitter. |
-|5 - Cliente aguarda retirada do pet. Caso o PetSitter cancele, o cliente é notificado. Do contrário, o cliente confirma a entrega do pet.|
-|6 - Cliente confirma recebimento do pet.|
+|5 - O cliente confirma a entrega do pet.| Recebe confirmação |
+|6 - Cliente confirma recebimento do pet.| Recebe confirmação e finaliza o serviço com o cliente |
 <br/>
 
 
